@@ -1,0 +1,1546 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* Dashboard Layout */
+.dashboard-page {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.dashboard-container {
+  padding: 24px;
+  margin-top: -115px;
+  position: relative;
+  z-index: 20;
+}
+
+.dashboard-main {
+  margin: 0 auto;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  justify-items: center;
+  align-items: stretch;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: stretch;
+    gap: 32px;
+  }
+}
+
+/* Card Styles */
+.card {
+  background: white;
+  border: 1px solid #eff0f3;
+  border-radius: 10px;
+  padding: 24px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 10;
+  width: 435px;
+  min-height: 280px;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* .card:hover {
+  border-color: #93c5fd;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+     0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  transform: translateY(-2px);
+} */
+
+.card-header {
+  margin-bottom: 16px;
+}
+
+.card-header-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-icon {
+  display: flex;
+  align-items: center;
+}
+
+.card-svg-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.card-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13px;
+  color: #0b131b;
+  margin: 0;
+}
+
+.card-content {
+  margin-top: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Table Styles */
+.table-container {
+  overflow-x: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.table {
+  width: 100%;
+  font-size: 14px;
+  border-collapse: collapse;
+  height: 100%;
+}
+
+.table-header {
+  background-color: #f9fafb;
+  display: flex;
+  flex-direction: row;
+}
+
+.table thead tr {
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  width: 100%;
+}
+
+.table th {
+  text-align: left;
+  padding: 12px 8px;
+  color: #718096;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  font-size: 13px;
+  flex-direction: row;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #f3f4f6;
+  display: flex;
+  width: 100%;
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table td {
+  padding: 12px 8px;
+  color: #23293d;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 12px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.table td:first-child {
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.table td:nth-child(2) {
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.table td:last-child {
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.balance-amount {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.sort-icon {
+  margin-left: 4px;
+}
+
+.account-number {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+}
+
+.account-number span:first-child {
+  font-weight: 500;
+}
+
+.account-sub {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+/* Filter Card Styles */
+.filter-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.filter-card {
+  background: white;
+  border: 1px solid rgba(26, 47, 87, 0.07);
+  border-radius: 10px;
+  padding: 24px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 1400px;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 16px;
+}
+
+.filter-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.filter-item:has(.search-container),
+.filter-item:has(input[placeholder*="Ref. No"]) {
+  margin-top: 20px;
+}
+
+.filter-label {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #374151;
+  margin: 0;
+}
+
+.filter-dropdown {
+  height: 36px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  background: white;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 16px;
+  padding-right: 32px;
+}
+
+.filter-input {
+  height: 36px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  background: white;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+}
+
+.filter-dropdown:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.filter-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.filter-divider {
+  width: 1px;
+  height: 90px;
+  background-color: #d1d5db;
+  margin: 0 8px;
+  flex-shrink: 0;
+  align-self: stretch;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-top: 20x;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  z-index: 1;
+}
+
+.search-input {
+  height: 36px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 8px 12px 8px 36px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  background: white;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+/* Transactions Card Styles */
+.transactions-card {
+  margin-top: 24px;
+}
+
+.transactions-card .card {
+  height: 350px;
+  width: 100%;
+  max-width: 1400px;
+}
+
+.transactions-card .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.export-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: white;
+  border: 1px solid rgba(47, 85, 183, 0.1);
+  border-radius: 6px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #5c6f9f;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.export-button:hover {
+  background-color: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.export-icon {
+  color: #6b7280;
+}
+
+.transaction-direction {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  width: fit-content;
+}
+
+.transaction-direction.outgoing {
+  background-color: #f4f6f8;
+  border: none;
+  color: #374151;
+  width: 90px;
+  height: 21px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0;
+}
+
+.transaction-direction.incoming {
+  background-color: #d1fae5;
+  border: 1px solid #10b981;
+  color: #065f46;
+}
+
+.direction-icon {
+  color: currentColor;
+}
+
+/* Icon Styles */
+.icon {
+  width: 12px;
+  height: 12px;
+  color: #9ca3af;
+}
+
+/* Balance Card Specific */
+.balance-card {
+  position: relative;
+}
+
+.balance-card .card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.balance-details {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.balance-details p {
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+.balance-summary {
+  background-color: #eff6ff;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #bfdbfe;
+}
+
+.balance-summary p:first-child {
+  color: #1e40af;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.balance-summary p:last-child {
+  color: #1e3a8a;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Flip Animation */
+.card-flip {
+  perspective: 1000px;
+}
+
+.card-flip .card {
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+.card-flip .card.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  backface-visibility: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 16px;
+    margin-top: -80px;
+  }
+
+  .card {
+    padding: 16px;
+    width: 100%;
+    height: auto;
+    min-height: 280px;
+  }
+
+  .table {
+    font-size: 12px;
+  }
+
+  .card-title {
+    font-size: 16px;
+  }
+}
+
+/* Footer Styles */
+.footer {
+  background-color: #fff;
+  border-top: 1px solid #e5e7eb;
+  justify-content: flex-start;
+  align-items: center;
+  height: 40px;
+  margin-top: auto;
+  margin-left: 0px;
+  padding-left: 60px;
+  display: flex;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.footer-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  font-style: normal;
+  color: #525866;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid #e2e4e9;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 850px;
+  height: 650px;
+  opacity: 1;
+  padding: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px 16px 24px;
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+}
+
+.modal-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 20;
+  width: 83px;
+  height: 2px;
+  background-color: #4215f5;
+}
+
+.modal-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  font-style: normal;
+  color: #111827;
+  margin: 0;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.modal-close:hover {
+  background-color: #f3f4f6;
+}
+
+.modal-body {
+  padding: 24px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.modal-vertical-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: 1px solid #e2e4e9;
+  border-radius: 8px;
+  padding: 16px;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.modal-list-item {
+  border-bottom: 1px solid #e2e4e9;
+  padding-bottom: 16px;
+}
+
+.modal-list-item:last-child {
+  border-bottom: none;
+}
+
+.modal-list-label {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  font-style: normal;
+  color: #868c98;
+  margin-bottom: 8px;
+}
+
+.modal-list-value {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  font-style: normal;
+  color: #0a0d14;
+}
+
+/* Clickable Table Rows */
+.clickable-row {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.clickable-row:hover {
+  background-color: #f9fafb;
+}
+
+/* Account Page Styles */
+.account-page-wrapper {
+  min-height: calc(100vh - 120px); /* Header ve Footer yüksekliğini çıkar */
+  background-color: #f8fafc;
+  padding: 24px;
+}
+
+.account-page {
+  min-height: 100%;
+}
+
+.account-container {
+  display: flex;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.account-sidebar {
+  width: 280px;
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid #e2e4e9;
+  padding: 24px;
+  height: fit-content;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sidebar-nav-item:hover {
+  background-color: #f6f8fa;
+  color: #374151;
+  border-radius: 8px;
+  gap: 6px;
+  opacity: 1;
+  border-bottom: 2px solid #e2e4e9;
+  padding: 8px 16px;
+}
+
+.sidebar-nav-item.active {
+  background-color: #f6f8fa;
+  color: #374151;
+  border-radius: 8px;
+  gap: 6px;
+  opacity: 1;
+  border-bottom: 2px solid #e2e4e9;
+  padding: 8px 16px;
+}
+
+.sidebar-nav-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.account-main {
+  flex: 1;
+}
+
+.account-card {
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid #e2e4e9;
+  padding: 32px;
+}
+
+.form-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 32px;
+}
+
+.form-section {
+  margin-bottom: 24px;
+}
+
+.form-label {
+  display: block;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background-color: white;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 10px;
+  z-index: 1;
+}
+
+.input-with-icon .form-input {
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggle-icon {
+  color: #6b7280;
+}
+
+.password-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 12px 16px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.info-icon {
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.info-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* Login Page Styles */
+.login-page {
+  min-height: 100vh;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-container {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  height: 600px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.login-left-panel {
+  flex: 1;
+  background-color: #7004b9;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 48px;
+  color: white;
+  overflow: hidden;
+}
+
+.left-panel-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 60px;
+}
+
+.login-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.login-subtitle {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.5;
+}
+
+.background-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  opacity: 0.3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pattern-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-right-panel {
+  flex: 1;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-form .form-section {
+  margin-bottom: 24px;
+}
+
+.login-form .form-label {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.login-form .form-input {
+  width: 100%;
+  padding: 12px 16px 12px 48px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background-color: white;
+  transition: border-color 0.2s;
+}
+
+.login-form .form-input:focus {
+  outline: none;
+  border-color: #7004b9;
+  box-shadow: 0 0 0 3px rgba(112, 4, 185, 0.1);
+}
+
+.login-form .input-with-icon {
+  position: relative;
+}
+
+.login-form .input-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+  z-index: 1;
+}
+
+.login-form .password-toggle {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-form .toggle-icon {
+  color: #6b7280;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 24px;
+}
+
+.forgot-link {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #7004b9;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.forgot-link:hover {
+  color: #5a0394;
+}
+
+.login-button {
+  width: 100%;
+  padding: 14px 24px;
+  background-color: #7004b9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-bottom: 24px;
+}
+
+.login-button:hover {
+  background-color: #5a0394;
+}
+
+.register-section {
+  text-align: center;
+}
+
+.register-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.register-link {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #7004b9;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.register-link:hover {
+  color: #5a0394;
+}
+
+/* OTP Page Styles */
+.otp-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.otp-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.otp-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 48px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.otp-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.otp-instruction {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.email-link {
+  color: #7004b9;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.email-link:hover {
+  color: #5a0394;
+}
+
+.otp-input-container {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.otp-input {
+  width: 56px;
+  height: 56px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  color: #7004b9;
+  background-color: white;
+  transition: all 0.2s;
+}
+
+.otp-input:focus {
+  outline: none;
+  border-color: #7004b9;
+  box-shadow: 0 0 0 3px rgba(112, 4, 185, 0.1);
+}
+
+.otp-input:not(:placeholder-shown) {
+  border-color: #7004b9;
+}
+
+.resend-section {
+  margin-bottom: 32px;
+}
+
+.resend-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.resend-link {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #7004b9;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.resend-link:hover {
+  color: #5a0394;
+}
+
+.otp-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.otp-actions .cancel-button {
+  padding: 12px 24px;
+  background-color: white;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.otp-actions .cancel-button:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.otp-actions .verify-button {
+  padding: 12px 24px;
+  background-color: #7004b9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.otp-actions .verify-button:hover {
+  background-color: #5a0394;
+}
+
+/* Password Reset Page Styles */
+.password-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.password-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.password-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 48px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.password-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.password-description {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.password-page .form-section {
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.password-page .form-label {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.password-page .form-input {
+  width: 100%;
+  padding: 12px 16px 12px 48px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background-color: white;
+  transition: border-color 0.2s;
+}
+
+.password-page .form-input:focus {
+  outline: none;
+  border-color: #7004b9;
+  box-shadow: 0 0 0 3px rgba(112, 4, 185, 0.1);
+}
+
+.password-page .input-with-icon {
+  position: relative;
+}
+
+.password-page .input-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+  z-index: 1;
+}
+
+.continue-button {
+  width: 100%;
+  padding: 14px 24px;
+  background-color: #7004b9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.continue-button:hover {
+  background-color: #5a0394;
+}
+
+/* New Password Page Styles */
+.newpassword-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.newpassword-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.newpassword-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 48px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.newpassword-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.newpassword-description {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.timer-section {
+  margin-bottom: 32px;
+}
+
+.timer-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Repeat Password Page Styles */
+.repeatpassword-page {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.repeatpassword-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.repeatpassword-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 48px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.repeatpassword-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.repeatpassword-description {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 32px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.save-login-button {
+  width: 100%;
+  background-color: #7004b9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 24px;
+}
+
+.save-login-button:hover {
+  background-color: #5a0394;
+}
+
+.profile-photo-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.profile-photo-placeholder {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.profile-photo {
+  border-radius: 50%;
+}
+
+.profile-photo-info {
+  flex: 1;
+}
+
+.photo-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.photo-header-icon {
+  color: #6b7280;
+}
+
+.photo-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.photo-info-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.upload-button {
+  padding: 8px 16px;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.upload-button:hover {
+  background-color: #5855eb;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.cancel-button {
+  padding: 12px 24px;
+  background-color: white;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cancel-button:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.save-button {
+  padding: 12px 24px;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.save-button:hover {
+  background-color: #5855eb;
+}

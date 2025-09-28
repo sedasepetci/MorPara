@@ -1,0 +1,79 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.843872" y="0.5" width="31" height="31" rx="15.5" fill="#E2E4E9"/>
+<g filter="url(#filter0_i_4_6111)">
+<g clip-path="url(#clip0_4_6111)">
+<rect x="0.843872" y="0.5" width="31" height="31" rx="15.5" fill="#E2E4E9"/>
+<g filter="url(#filter1_di_4_6111)">
+<ellipse cx="16.3438" cy="29.95" rx="12.4" ry="9.3" fill="url(#paint0_radial_4_6111)" shape-rendering="crispEdges"/>
+<path d="M16.3442 21.15C19.6705 21.1501 22.6627 22.162 24.812 23.774C26.9611 25.3859 28.2436 27.5744 28.2437 29.9498C28.2437 32.3253 26.9613 34.5146 24.812 36.1266C22.6627 37.7385 19.6704 38.7495 16.3442 38.7496C13.0178 38.7496 10.0249 37.7386 7.87549 36.1266C5.72624 34.5146 4.44385 32.3253 4.44385 29.9498C4.44392 27.5745 5.72643 25.3859 7.87549 23.774C10.0249 22.162 13.0178 21.15 16.3442 21.15Z" stroke="url(#paint1_radial_4_6111)" shape-rendering="crispEdges"/>
+</g>
+<g filter="url(#filter2_di_4_6111)">
+<circle cx="16.3439" cy="12.9" r="6.2" fill="url(#paint2_radial_4_6111)" shape-rendering="crispEdges"/>
+<circle cx="16.3439" cy="12.9" r="5.7" stroke="url(#paint3_radial_4_6111)" shape-rendering="crispEdges"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_4_6111" x="0.843872" y="-7.5" width="31" height="39" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-8"/>
+<feGaussianBlur stdDeviation="8"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.7712 0 0 0 0 0.78 0 0 0 0 0.7888 0 0 0 0.48 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_4_6111"/>
+</filter>
+<filter id="filter1_di_4_6111" x="-0.0561523" y="12.65" width="32.8" height="34.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.541176 0 0 0 0 0.560784 0 0 0 0 0.576471 0 0 0 0.16 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4_6111"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4_6111" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-8"/>
+<feGaussianBlur stdDeviation="4"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_4_6111"/>
+</filter>
+<filter id="filter2_di_4_6111" x="6.14392" y="-1.29999" width="20.4" height="28.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.541176 0 0 0 0 0.560784 0 0 0 0 0.576471 0 0 0 0.16 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4_6111"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4_6111" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-8"/>
+<feGaussianBlur stdDeviation="4"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_4_6111"/>
+</filter>
+<radialGradient id="paint0_radial_4_6111" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.3438 20.65) rotate(90) scale(18.6 24.8)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_4_6111" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.3438 20.65) rotate(90) scale(18.6 24.8)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint2_radial_4_6111" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.3439 6.70001) rotate(90) scale(12.4)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint3_radial_4_6111" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(16.3439 6.70001) rotate(90) scale(12.4)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_4_6111">
+<rect x="0.843872" y="0.5" width="31" height="31" rx="15.5" fill="white"/>
+</clipPath>
+</defs>
+</svg>
